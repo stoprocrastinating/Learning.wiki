@@ -1,1 +1,5 @@
-Welcome to the Learning wiki!
+This is a road map / notes for what I'm learning in summer 2018 to prepare for a career. Topics include:
+
+Machine Learning / Data Science
+Cyber Security
+Software Engineering
